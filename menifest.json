@@ -1,0 +1,9 @@
+{
+    "menifest_version" :3,
+    "version": "1.1",
+    "name":"lead tracker",
+    "action" : {
+        "default_popup" : "index.html",
+        
+    }
+}
